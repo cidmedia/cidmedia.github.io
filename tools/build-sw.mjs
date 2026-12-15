@@ -45,6 +45,12 @@ writeFileSync(join(root, 'manifest.webmanifest'), JSON.stringify({
     { src: 'assets/icons/maskable-192.png', sizes: '192x192', type: 'image/png', purpose: 'maskable' },
     { src: 'assets/icons/maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
   ],
+  screenshots: [
+    { src: 'assets/screenshots/home-wide.jpg', sizes: '1280x720', type: 'image/jpeg', form_factor: 'wide', label: 'CID homepage: Where Talent Meets Opportunity' },
+    { src: 'assets/screenshots/jobs-wide.jpg', sizes: '1280x720', type: 'image/jpeg', form_factor: 'wide', label: 'Media jobs and projects' },
+    { src: 'assets/screenshots/home-narrow.jpg', sizes: '540x1170', type: 'image/jpeg', form_factor: 'narrow', label: 'CID on mobile' },
+    { src: 'assets/screenshots/talent-narrow.jpg', sizes: '540x1170', type: 'image/jpeg', form_factor: 'narrow', label: 'Discover media talent' },
+  ],
   shortcuts: [
     { name: 'Discover Talent', url: './talent.html', icons: [{ src: 'assets/icons/icon-192.png', sizes: '192x192' }] },
     { name: 'Jobs & Projects', url: './jobs.html', icons: [{ src: 'assets/icons/icon-192.png', sizes: '192x192' }] },

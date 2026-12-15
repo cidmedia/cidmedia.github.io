@@ -174,6 +174,7 @@ function header(p, rel) {
     </nav>
     <div class="header-actions">
       <a class="icon-btn" href="${rel}talent.html?view=saved" aria-label="Saved profiles">${i('heart')}<span class="count" data-count="savedTalent" hidden>0</span></a>
+      <button class="icon-btn" type="button" data-install hidden aria-label="Install the CID app" title="Install app">${i('download')}</button>
       <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">${i('sun')}</button>
       <a class="btn btn-sm btn-outline btn-cta-secondary" href="${rel}hire-talent.html">Find &amp; Hire Talent</a>
       <a class="btn btn-sm btn-primary btn-cta-primary" href="${rel}join.html">Join as a Professional</a>
