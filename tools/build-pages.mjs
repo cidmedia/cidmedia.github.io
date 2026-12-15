@@ -9,6 +9,8 @@ import { categoryPhoto } from '../js/photos.js';
 import * as pre from './prerender.mjs';
 
 const SITE_URL = process.env.CID_SITE_URL || 'https://cidmedia.github.io/';
+// Optional: Google Search Console HTML-tag verification token (set CID_GSC_TOKEN when building).
+const GSC_TOKEN = process.env.CID_GSC_TOKEN || '';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const data = (n) => JSON.parse(readFileSync(join(root, 'data', `${n}.json`), 'utf8'));
 const company = data('company');
@@ -91,7 +93,17 @@ function head(p, rel) {
   const canonical = SITE_URL + (p.path === 'index.html' ? '' : p.path);
   const title = p.path === 'index.html' ? `${company.platform} | ${company.tagline}` : `${p.title} | CID – Media Talent Network`;
   const robots = p.noindex ? 'noindex, nofollow' : 'index, follow';
-  const ld = p.jsonld ? `<script type="application/ld+json">${JSON.stringify(p.jsonld).replace(/</g, '\\u003c')}</script>` : '';
+  const graph = [];
+  if (p.jsonld) graph.push(...(Array.isArray(p.jsonld) ? p.jsonld : [p.jsonld]));
+  if (!p.noindex && p.path !== 'index.html' && p.path !== '404.html') {
+    graph.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+      { '@type': 'ListItem', position: 2, name: p.title, item: canonical },
+    ] });
+  }
+  const ld = graph.map((g) => `<script type="application/ld+json">${JSON.stringify(g).replace(/</g, '\\u003c')}</script>`).join('\n');
+  const ogImage = `${SITE_URL}assets/branding/og-image.jpg`;
+  const ogAlt = 'CID – Media Talent Network: Where Talent Meets Opportunity';
   return `<!DOCTYPE html>
 <html lang="en-IN" data-theme="dark">
 <head>
@@ -111,9 +123,21 @@ function head(p, rel) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(p.description)}">
 <meta property="og:url" content="${esc(canonical)}">
-<meta property="og:image" content="${esc(SITE_URL)}assets/branding/og-image.jpg">
+<meta property="og:image" content="${esc(ogImage)}">
+<meta property="og:image:secure_url" content="${esc(ogImage)}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(ogAlt)}">
 <meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(p.description)}">
+<meta name="twitter:image" content="${esc(ogImage)}">
+<meta name="twitter:image:alt" content="${esc(ogAlt)}">
+<meta name="author" content="CID – Media Talent Network">
+<meta name="application-name" content="CID">${GSC_TOKEN ? `
+<meta name="google-site-verification" content="${esc(GSC_TOKEN)}">` : ''}
 <link rel="manifest" href="${rel}manifest.webmanifest">
 <link rel="icon" href="${rel}favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="${rel}assets/icons/favicon-32.png">
@@ -300,7 +324,10 @@ pages.push({
   path: 'index.html', page: 'home', compareTray: true,
   title: 'Home',
   description: 'CID – Media Talent Network: discover media professionals, showcase creative portfolios and CVs, and find media jobs in Kerala and India. Where Talent Meets Opportunity.',
-  jsonld: orgLD,
+  jsonld: [orgLD, {
+    '@context': 'https://schema.org', '@type': 'WebSite', name: 'CID – Media Talent Network', alternateName: 'CID', url: SITE_URL,
+    inLanguage: 'en-IN', description: company.description, publisher: { '@type': 'Organization', name: 'CID – Media Talent Network', url: SITE_URL },
+  }],
   body: (rel) => `${journeyBg()}
 <section class="hero has-slides" aria-labelledby="hero-title">
   <div class="hero-slides" aria-hidden="true">${['set-night', 'tv-studio', 'stage-lights', 'mixing-desk'].map((k, n) => `${n === 0 ? `<img ${photoAttrs(rel, k, '(min-width: 1200px) 1200px, 100vw')} alt="" width="1600" height="1066" decoding="async" fetchpriority="high" class="is-active">` : `<img src="${BLANK}" data-srcset="${photoSet(rel, k)}" sizes="(min-width: 1200px) 1200px, 100vw" alt="" width="1600" height="1066" decoding="async">`}`).join('')}</div>
@@ -734,7 +761,7 @@ for (const p of pages) page(p);
 const indexable = pages.filter((p) => !p.noindex).map((p) => p.path);
 writeFileSync(join(root, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${indexable.map((p) => `  <url><loc>${SITE_URL}${p === 'index.html' ? '' : p}</loc><changefreq>weekly</changefreq><priority>${p === 'index.html' ? '1.0' : '0.7'}</priority></url>`).join('\n')}
+${indexable.map((p) => `  <url><loc>${SITE_URL}${p === 'index.html' ? '' : p}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod><changefreq>weekly</changefreq><priority>${p === 'index.html' ? '1.0' : '0.7'}</priority></url>`).join('\n')}
 </urlset>
 `);
 writeFileSync(join(root, 'robots.txt'), `User-agent: *
