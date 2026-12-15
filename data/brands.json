@@ -1,0 +1,39 @@
+[
+  {
+    "id": "madly-yummy",
+    "name": "Madly Yummy",
+    "initials": "MY",
+    "kind": "Personal brand · Food exploration & content",
+    "founderId": "madly-yummy",
+    "url": "https://www.instagram.com/madly_yummy/",
+    "urlLabel": "Instagram @madly_yummy",
+    "description": "The personal brand of co-founder Madly Yummy: food exploration, influencer content and digital storytelling.",
+    "logo": "assets/founders/madly-yummy.jpg",
+    "logoCredit": "Profile picture from @madly_yummy on Instagram",
+    "logoIsPhoto": true
+  },
+  {
+    "id": "ktown-kitchen",
+    "name": "K-Town Kitchen",
+    "initials": "KT",
+    "kind": "Hospitality business",
+    "founderId": "yadhil-m-iqbal",
+    "url": "https://www.instagram.com/ktown_kitchen/",
+    "urlLabel": "Instagram @ktown_kitchen",
+    "description": "The official business of co-founder Yadhil M Iqbal.",
+    "logo": "assets/brands/ktown-kitchen.png",
+    "logoCredit": "Malayalam logo (കുഴിമന്തി കട) from ikkubhaisgroup.com"
+  },
+  {
+    "id": "ikku-bhais-group",
+    "name": "Ikku Bhai's Group",
+    "initials": "IB",
+    "kind": "Business group",
+    "founderId": "yadhil-m-iqbal",
+    "url": "https://ikkubhaisgroup.com/",
+    "urlLabel": "ikkubhaisgroup.com",
+    "description": "The business group associated with co-founder Yadhil M Iqbal.",
+    "logo": "assets/brands/ikku-bhais.png",
+    "logoCredit": "Logo from ikkubhaisgroup.com"
+  }
+]

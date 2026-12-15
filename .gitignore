@@ -1,0 +1,14 @@
+# Local tooling output
+node_modules/
+.playwright-mcp/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Never commit real recruitment records, CVs or private documents
+private/
+uploads/
+*.env
+.env*

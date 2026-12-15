@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /cid.github.io/dashboard/
+Disallow: /cid.github.io/talent-profile.html
+Disallow: /cid.github.io/job-details.html
+Disallow: /cid.github.io/portfolio-details.html
+Disallow: /cid.github.io/demo.html
+
+Sitemap: https://hakeempazhu.github.io/cid.github.io/sitemap.xml

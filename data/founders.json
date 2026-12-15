@@ -1,0 +1,59 @@
+[
+  {
+    "id": "madly-yummy",
+    "slug": "madly-yummy",
+    "name": "Madly Yummy",
+    "initials": "MY",
+    "designation": "Co-Founder & Owner, CID",
+    "profession": "Food Explorer, Influencer and Digital Content Creator",
+    "personalBrand": "Madly Yummy",
+    "links": [
+      {
+        "label": "Instagram",
+        "handle": "@madly_yummy",
+        "url": "https://www.instagram.com/madly_yummy/",
+        "type": "instagram"
+      }
+    ],
+    "photo": "assets/founders/madly-yummy.jpg",
+    "approvedBio": null,
+    "instagramPosts": [],
+    "milestones": [],
+    "photoCredit": "Profile picture from @madly_yummy on Instagram"
+  },
+  {
+    "id": "yadhil-m-iqbal",
+    "slug": "yadhil-m-iqbal",
+    "name": "Yadhil M Iqbal",
+    "initials": "YI",
+    "designation": "Co-Founder & Owner, CID",
+    "profession": "Entrepreneur, Influencer and Content Creator",
+    "business": "K-Town Kitchen",
+    "businessGroup": "Ikku Bhai's Group",
+    "links": [
+      {
+        "label": "Instagram",
+        "handle": "@yadil_m_iqbal",
+        "url": "https://www.instagram.com/yadil_m_iqbal/",
+        "type": "instagram"
+      },
+      {
+        "label": "K-Town Kitchen",
+        "handle": "@ktown_kitchen",
+        "url": "https://www.instagram.com/ktown_kitchen/",
+        "type": "instagram"
+      },
+      {
+        "label": "Ikku Bhai's Group",
+        "handle": "ikkubhaisgroup.com",
+        "url": "https://ikkubhaisgroup.com/",
+        "type": "web"
+      }
+    ],
+    "photo": "assets/founders/yadhil-m-iqbal.jpg",
+    "approvedBio": null,
+    "instagramPosts": [],
+    "milestones": [],
+    "photoCredit": "Profile picture from @yadil_m_iqbal on Instagram"
+  }
+]

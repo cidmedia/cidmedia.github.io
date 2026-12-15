@@ -1,0 +1,58 @@
+[
+  {
+    "id": "staffing",
+    "icon": "users",
+    "name": "Media production staffing",
+    "text": "Crew up a shoot with vetted camera, sound, lighting, styling and post-production professionals.",
+    "primary": true
+  },
+  {
+    "id": "recruitment",
+    "icon": "briefcase",
+    "name": "Project-based recruitment",
+    "text": "Short-term and long-term hiring for production houses, channels, agencies and brands.",
+    "primary": true
+  },
+  {
+    "id": "talent-management",
+    "icon": "award",
+    "name": "Talent management",
+    "text": "Profile building, portfolio guidance and opportunity matching for registered professionals.",
+    "primary": true
+  },
+  {
+    "id": "content",
+    "icon": "clapperboard",
+    "name": "Creative content production",
+    "text": "End-to-end production teams for commercials, reels, YouTube series and brand films.",
+    "primary": true
+  },
+  {
+    "id": "influencer",
+    "icon": "sparkles",
+    "name": "Influencer marketing",
+    "text": "Connect brands with creators whose audiences match the campaign — a secondary CID service.",
+    "primary": false
+  },
+  {
+    "id": "celebrity",
+    "icon": "star",
+    "name": "Celebrity collaborations",
+    "text": "Coordinated appearances, endorsements and collaborations through official channels.",
+    "primary": false
+  },
+  {
+    "id": "promotions",
+    "icon": "megaphone",
+    "name": "Brand promotions",
+    "text": "Launches, openings and promotional content for hospitality, retail and lifestyle brands.",
+    "primary": false
+  },
+  {
+    "id": "campaigns",
+    "icon": "target",
+    "name": "Campaign coordination",
+    "text": "Planning, scheduling and on-ground coordination of multi-creator campaigns.",
+    "primary": false
+  }
+]
