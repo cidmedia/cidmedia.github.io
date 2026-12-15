@@ -54,8 +54,10 @@ Requires Node 18 or later. There are no npm dependencies.
 
 ## Deploy to GitHub Pages
 
-1. Push this folder to a repository named `cid` (or any name).
-2. **Settings → Pages → Source: GitHub Actions.** The included workflow, `.github/workflows/deploy.yml`, publishes the committed files and leaves out `tools/`, `docs/` and `README.md`.
+The live site is **https://cidmedia.github.io/**, served from the `main` branch of the `cidmedia/cidmedia.github.io` repository (Settings → Pages → Deploy from a branch → `main` / root). There is no build step on GitHub: the generated files are committed.
+
+1. Push this folder to the repository.
+2. Pages publishes `main` automatically for a `<name>.github.io` repository; otherwise set **Settings → Pages → Deploy from a branch → main / (root)**.
 3. Set the public URL, rebuild and commit, so canonical links, Open Graph tags, `sitemap.xml` and `robots.txt` point to the real address:
 
    ```bash
