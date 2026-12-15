@@ -8,7 +8,7 @@ import { iconSvg as i } from '../js/icons.js';
 import { categoryPhoto } from '../js/photos.js';
 import * as pre from './prerender.mjs';
 
-const SITE_URL = process.env.CID_SITE_URL || 'https://hakeempazhu.github.io/cid.github.io/';
+const SITE_URL = process.env.CID_SITE_URL || 'https://cidmedia.github.io/';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const data = (n) => JSON.parse(readFileSync(join(root, 'data', `${n}.json`), 'utf8'));
 const company = data('company');

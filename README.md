@@ -3,7 +3,7 @@
 **Where Talent Meets Opportunity.** This is Phase 1 of CID (Celebrities Influencers Direct You): a premium static website and an interactive business prototype for a media talent network. It covers talent discovery, recruitment, CVs and portfolios.
 
 - Plain HTML, CSS and vanilla JavaScript (ES modules). No framework, no runtime server, no database.
-- Runs directly on GitHub Pages under a repository path (`https://hakeempazhu.github.io/cid.github.io/`) or at a domain root. Every path is relative.
+- Runs directly on GitHub Pages under a repository path (`https://cidmedia.github.io/`) or at a domain root. Every path is relative.
 - Installable PWA with offline support.
 
 > **Demonstration only.** The demo dataset holds 72 professionals across 49 categories, 142 portfolio works, 16 employers, 65 jobs (61 open), 180 applications and 8 projects. Every professional, employer, job, application and project in this site is synthetic and labelled as a sample. The dashboards run in a browser-only **Demo Mode**. Nothing a visitor does is sent to CID, an employer or anyone else, and none of it is stored outside that visitor's own browser (`localStorage`).
