@@ -1,9 +1,6 @@
 User-agent: *
 Allow: /
-Disallow: /dashboard/
-Disallow: /talent-profile.html
-Disallow: /job-details.html
-Disallow: /portfolio-details.html
-Disallow: /demo.html
+Disallow: /admin/
+Disallow: /application-success.html
 
 Sitemap: https://cidmedia.github.io/sitemap.xml

@@ -1,7 +1,7 @@
 {
-  "name": "CID – Media Talent Network",
+  "name": "CID Recruitment",
   "short_name": "CID",
-  "description": "Where Talent Meets Opportunity. Discover, showcase, connect and hire media professionals.",
+  "description": "Join the Future of Media with CID. Apply for media and creative roles, and manage recruitment in the admin demo.",
   "id": "./",
   "start_url": "./index.html?source=pwa",
   "scope": "./",
@@ -51,34 +51,34 @@
       "sizes": "1280x720",
       "type": "image/jpeg",
       "form_factor": "wide",
-      "label": "CID homepage: Where Talent Meets Opportunity"
+      "label": "CID Recruitment homepage with countdown"
     },
     {
-      "src": "assets/screenshots/jobs-wide.jpg",
+      "src": "assets/screenshots/admin-wide.jpg",
       "sizes": "1280x720",
       "type": "image/jpeg",
       "form_factor": "wide",
-      "label": "Media jobs and projects"
+      "label": "Recruitment admin dashboard"
     },
     {
       "src": "assets/screenshots/home-narrow.jpg",
       "sizes": "540x1170",
       "type": "image/jpeg",
       "form_factor": "narrow",
-      "label": "CID on mobile"
+      "label": "CID Recruitment on mobile"
     },
     {
-      "src": "assets/screenshots/talent-narrow.jpg",
+      "src": "assets/screenshots/apply-narrow.jpg",
       "sizes": "540x1170",
       "type": "image/jpeg",
       "form_factor": "narrow",
-      "label": "Discover media talent"
+      "label": "Application form"
     }
   ],
   "shortcuts": [
     {
-      "name": "Discover Talent",
-      "url": "./talent.html",
+      "name": "Apply Now",
+      "url": "./apply.html",
       "icons": [
         {
           "src": "assets/icons/icon-192.png",
@@ -87,18 +87,8 @@
       ]
     },
     {
-      "name": "Jobs & Projects",
-      "url": "./jobs.html",
-      "icons": [
-        {
-          "src": "assets/icons/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "Demo Dashboard",
-      "url": "./demo.html",
+      "name": "Admin dashboard (demo)",
+      "url": "./admin/dashboard.html",
       "icons": [
         {
           "src": "assets/icons/icon-192.png",

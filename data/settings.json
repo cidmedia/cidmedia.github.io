@@ -1,1 +1,81 @@
-{"demoVersion":4,"dataGenerated":"2026-12-14","demoRoles":[{"id":"guest","label":"Guest"},{"id":"professional","label":"Media Professional"},{"id":"employer","label":"Employer"},{"id":"recruiter","label":"CID Recruiter"},{"id":"admin","label":"CID Administrator"}],"demoPersona":{"professionalId":"t002","employerId":"e002"},"employmentTypes":{"freelance":"Freelance","full-time":"Full-time","part-time":"Part-time","project":"Project-based","contract":"Contract","internship":"Internship","temporary":"Temporary staffing"},"workModes":{"onsite":"On-site","remote":"Remote","hybrid":"Hybrid"},"stages":[{"id":"new","label":"New Application"},{"id":"screening","label":"Screening"},{"id":"shortlisted","label":"Shortlisted"},{"id":"interview","label":"Interview"},{"id":"selected","label":"Selected"},{"id":"hired","label":"Hired"},{"id":"rejected","label":"Rejected"}],"professionalStatuses":["Draft","Applied","Under Review","Shortlisted","Interview Scheduled","Selected","Rejected","Withdrawn"],"verificationStatuses":["pending","under-review","approved","rejected","suspended"],"productionTypes":[{"id":"commercial","name":"Commercial advertisement","roles":["director","cinematographer","cameraman","lighting-technician","makeup-artist","video-editor","colourist","sound-engineer"]},{"id":"film","name":"Film production","roles":["director","assistant-director","cinematographer","production-manager","sound-engineer","costume-designer","makeup-artist","film-editor","vfx-artist"]},{"id":"youtube","name":"YouTube content","roles":["youtuber","scriptwriter","cameraman","video-editor","motion-designer"]},{"id":"instagram","name":"Instagram campaign","roles":["instagram-creator","influencer","photographer","video-editor","social-media-manager"]},{"id":"food","name":"Food promotion","roles":["content-creator","photographer","videographer","video-editor","social-media-manager"]},{"id":"wedding","name":"Wedding production","roles":["cameraman","photographer","drone-operator","video-editor","makeup-artist"]},{"id":"corporate","name":"Corporate video","roles":["director","cameraman","scriptwriter","video-editor","voice-over"]},{"id":"event","name":"Event coverage","roles":["cameraman","photographer","anchor","drone-operator","video-editor"]},{"id":"music-video","name":"Music video","roles":["director","cinematographer","colourist","makeup-artist","costume-designer","video-editor"]},{"id":"short-film","name":"Short film","roles":["director","scriptwriter","cinematographer","sound-engineer","video-editor","music-composer"]},{"id":"podcast","name":"Podcast production","roles":["anchor","sound-engineer","audio-editor","video-editor","social-media-manager"]},{"id":"social","name":"Social media campaign","roles":["social-media-manager","content-creator","graphic-designer","copywriter","video-editor"]}],"enquiryCategories":["Hire a media professional","Build a production team","Post a job requirement","Join the CID talent network","Influencer collaboration","Celebrity collaboration","Media production","Business partnership","General enquiry"],"palettes":[["#3b2a12","#0b0b0b","rgba(243,215,122,0.55)"],["#13243b","#060a12","rgba(125,211,252,0.45)"],["#3b1220","#0b0507","rgba(251,113,133,0.45)"],["#12342a","#050c0a","rgba(74,222,128,0.4)"],["#2a1a3b","#08050c","rgba(192,132,252,0.45)"],["#3b3012","#0c0905","rgba(251,191,36,0.5)"],["#1f2933","#050607","rgba(192,192,192,0.45)"],["#3b1d12","#0c0604","rgba(251,146,60,0.45)"]],"popularSearches":["Cameraman","Video Editor","Scriptwriter","Influencer","Cinematographer","Graphic Designer"]}
+{
+  "statuses": [
+    { "id": "new", "label": "New Application", "tone": "info", "column": "new" },
+    { "id": "review", "label": "Under Review", "tone": "info", "column": "review" },
+    { "id": "shortlisted", "label": "Shortlisted", "tone": "gold", "column": "shortlisted" },
+    { "id": "contacted", "label": "Contacted", "tone": "gold", "column": "contacted" },
+    { "id": "interview-scheduled", "label": "Interview Scheduled", "tone": "warning", "column": "interview" },
+    { "id": "interview-completed", "label": "Interview Completed", "tone": "warning", "column": "interview" },
+    { "id": "selected", "label": "Selected", "tone": "success", "column": "selected" },
+    { "id": "offer-pending", "label": "Offer Pending", "tone": "success", "column": "selected" },
+    { "id": "hired", "label": "Hired", "tone": "success", "column": "hired" },
+    { "id": "on-hold", "label": "On Hold", "tone": "neutral", "column": "on-hold" },
+    { "id": "rejected", "label": "Rejected", "tone": "danger", "column": "rejected" },
+    { "id": "withdrawn", "label": "Withdrawn", "tone": "neutral", "column": null },
+    { "id": "archived", "label": "Archived", "tone": "neutral", "column": null }
+  ],
+  "pipelineColumns": [
+    { "id": "new", "label": "New Applications", "status": "new" },
+    { "id": "review", "label": "Under Review", "status": "review" },
+    { "id": "shortlisted", "label": "Shortlisted", "status": "shortlisted" },
+    { "id": "contacted", "label": "Contacted", "status": "contacted" },
+    { "id": "interview", "label": "Interview", "status": "interview-scheduled" },
+    { "id": "selected", "label": "Selected", "status": "selected" },
+    { "id": "hired", "label": "Hired", "status": "hired" },
+    { "id": "on-hold", "label": "On Hold", "status": "on-hold" },
+    { "id": "rejected", "label": "Rejected", "status": "rejected" }
+  ],
+  "shortlistStatuses": ["shortlisted", "contacted", "interview-scheduled", "interview-completed", "selected", "offer-pending", "hired"],
+  "ratingCriteria": [
+    { "id": "experience", "label": "Relevant experience", "weight": 15 },
+    { "id": "technical", "label": "Technical skills", "weight": 15 },
+    { "id": "creative", "label": "Creative skills", "weight": 15 },
+    { "id": "portfolio", "label": "Portfolio quality", "weight": 20 },
+    { "id": "cv", "label": "CV quality", "weight": 5 },
+    { "id": "suitability", "label": "Role suitability", "weight": 15 },
+    { "id": "interview", "label": "Interview performance", "weight": 10 },
+    { "id": "availability", "label": "Availability", "weight": 5 }
+  ],
+  "fileRules": {
+    "cv": { "maxMB": 10, "accept": ["pdf", "doc", "docx"], "required": true },
+    "image": { "maxMB": 10, "accept": ["jpg", "jpeg", "png", "webp"] },
+    "document": { "maxMB": 20, "accept": ["pdf", "doc", "docx", "txt", "ppt", "pptx"] },
+    "audio": { "maxMB": 25, "accept": ["mp3", "wav", "m4a"] },
+    "video": { "maxMB": 100, "accept": ["mp4", "mov", "webm"] },
+    "photo": { "maxMB": 5, "accept": ["jpg", "jpeg", "png", "webp"] },
+    "maxPortfolioEntries": 10,
+    "blocked": ["exe", "bat", "cmd", "com", "msi", "js", "mjs", "vbs", "ps1", "sh", "jar", "apk", "scr", "html", "htm", "svg", "docm", "xlsm", "pptm", "dotm", "zip", "rar", "7z"]
+  },
+  "employmentPreferences": ["Full-time", "Part-time", "Freelance", "Contract", "Internship", "Project-based", "Open to all"],
+  "experienceLevels": [
+    { "id": "fresher", "label": "Fresher", "min": 0, "max": 0 },
+    { "id": "lt1", "label": "Less than one year", "min": 0, "max": 1 },
+    { "id": "1-3", "label": "One to three years", "min": 1, "max": 3 },
+    { "id": "3-5", "label": "Three to five years", "min": 3, "max": 5 },
+    { "id": "5-10", "label": "Five to ten years", "min": 5, "max": 10 },
+    { "id": "10+", "label": "More than ten years", "min": 10, "max": 40 }
+  ],
+  "employmentStatuses": ["Employed full-time", "Employed part-time", "Freelancing", "Student", "Between roles"],
+  "availability": ["Immediately", "Within 2 weeks", "Within 1 month", "Within 2 months", "After 2 months"],
+  "languages": ["Malayalam", "English", "Hindi", "Tamil", "Kannada", "Telugu", "Arabic", "Urdu", "Bengali", "Marathi"],
+  "skillSuggestions": ["Adobe Premiere Pro", "DaVinci Resolve", "Final Cut Pro", "After Effects", "Photoshop", "Illustrator", "Lightroom", "Figma", "Blender", "Pro Tools", "Logic Pro", "Camera operation", "Lighting", "Storytelling", "Scriptwriting", "Colour grading", "Motion graphics", "Sound design", "On-camera presence", "Social media strategy", "Video editing", "Photography", "Drone operation", "Copywriting", "Content planning"],
+  "heardFrom": ["Instagram", "Facebook", "YouTube", "WhatsApp", "Friend or colleague", "CID founders", "College or institute", "News or media", "Other"],
+  "sources": ["Website", "Instagram", "Referral", "WhatsApp", "Walk-in", "Added manually"],
+  "tagSuggestions": ["Excellent Portfolio", "Strong Communication", "Immediate Joiner", "Experienced", "Fresher", "Requires Follow-up", "Founder Review", "Interview Priority", "Potential Future Candidate"],
+  "permissionRoles": [
+    { "id": "owner", "label": "Owner", "can": ["all"] },
+    { "id": "super-admin", "label": "Super Admin", "can": ["all"] },
+    { "id": "recruiter", "label": "Recruiter", "can": ["candidates", "status", "lists", "interviews", "communications", "reports"] },
+    { "id": "reviewer", "label": "Reviewer", "can": ["notes", "ratings", "view"] },
+    { "id": "read-only", "label": "Read-only Administrator", "can": ["view"] }
+  ],
+  "reviewers": [
+    { "id": "r1", "name": "Demo Recruiter A", "role": "recruiter" },
+    { "id": "r2", "name": "Demo Recruiter B", "role": "recruiter" },
+    { "id": "r3", "name": "Demo Reviewer C", "role": "reviewer" },
+    { "id": "r4", "name": "Founder Review (demo)", "role": "owner" }
+  ],
+  "duplicatePolicy": "flag",
+  "formMode": "multi-step",
+  "phoneDefaultCode": "+91"
+}

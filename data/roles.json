@@ -1,0 +1,1465 @@
+{
+  "categories": [
+    {
+      "id": "camera-production",
+      "name": "Camera and Production",
+      "icon": "camera",
+      "order": 1
+    },
+    {
+      "id": "direction-writing",
+      "name": "Direction and Writing",
+      "icon": "clapperboard",
+      "order": 2
+    },
+    {
+      "id": "editing-post",
+      "name": "Editing and Post-Production",
+      "icon": "scissors",
+      "order": 3
+    },
+    {
+      "id": "presenting-performance",
+      "name": "Presenting and Performance",
+      "icon": "mic",
+      "order": 4
+    },
+    {
+      "id": "design-creative",
+      "name": "Design and Creative",
+      "icon": "palette",
+      "order": 5
+    },
+    {
+      "id": "audio-music",
+      "name": "Audio and Music",
+      "icon": "headphones",
+      "order": 6
+    },
+    {
+      "id": "digital-management",
+      "name": "Digital Media and Management",
+      "icon": "megaphone",
+      "order": 7
+    },
+    {
+      "id": "other",
+      "name": "Other",
+      "icon": "sparkles",
+      "order": 8
+    }
+  ],
+  "roles": [
+    {
+      "id": "cameraman",
+      "name": "Cameraman",
+      "categoryId": "camera-production",
+      "icon": "camera",
+      "description": "Operates cameras on shoots, from studio to outdoor productions.",
+      "requiredSkills": [
+        "Camera operation",
+        "Framing and composition",
+        "Shot planning"
+      ],
+      "portfolioTypes": [
+        "Videos",
+        "Showreels"
+      ],
+      "questionSet": "camera",
+      "hiringTarget": 3,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 1
+    },
+    {
+      "id": "camera-operator",
+      "name": "Camera Operator",
+      "categoryId": "camera-production",
+      "icon": "camera",
+      "description": "Runs single or multi-camera setups for live and recorded content.",
+      "requiredSkills": [
+        "Multi-camera",
+        "Camera operation",
+        "Gimbal work"
+      ],
+      "portfolioTypes": [
+        "Videos",
+        "Showreels"
+      ],
+      "questionSet": "camera",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 2
+    },
+    {
+      "id": "cinematographer",
+      "name": "Cinematographer",
+      "categoryId": "camera-production",
+      "icon": "camera",
+      "description": "Shapes the look of a production through camera, lens and light.",
+      "requiredSkills": [
+        "Lighting design",
+        "Lens selection",
+        "Colour awareness"
+      ],
+      "portfolioTypes": [
+        "Videos",
+        "Showreels"
+      ],
+      "questionSet": "camera",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 3
+    },
+    {
+      "id": "videographer",
+      "name": "Videographer",
+      "categoryId": "camera-production",
+      "icon": "camera",
+      "description": "Shoots and often edits events, interviews and branded videos.",
+      "requiredSkills": [
+        "Event coverage",
+        "Interview setup",
+        "Basic editing"
+      ],
+      "portfolioTypes": [
+        "Videos",
+        "Showreels"
+      ],
+      "questionSet": "camera",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 4
+    },
+    {
+      "id": "photographer",
+      "name": "Photographer",
+      "categoryId": "camera-production",
+      "icon": "camera",
+      "description": "Creates stills for campaigns, events, food and portraits.",
+      "requiredSkills": [
+        "Composition",
+        "Lighting",
+        "Photo editing"
+      ],
+      "portfolioTypes": [
+        "Photographs"
+      ],
+      "questionSet": "photography",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 5
+    },
+    {
+      "id": "drone-operator",
+      "name": "Drone Operator",
+      "categoryId": "camera-production",
+      "icon": "camera",
+      "description": "Captures aerial footage safely and within regulations.",
+      "requiredSkills": [
+        "Aerial cinematography",
+        "Flight planning",
+        "Safety compliance"
+      ],
+      "portfolioTypes": [
+        "Videos",
+        "Showreels"
+      ],
+      "questionSet": "camera",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 6
+    },
+    {
+      "id": "camera-assistant",
+      "name": "Camera Assistant",
+      "categoryId": "camera-production",
+      "icon": "camera",
+      "description": "Supports the camera team with focus, gear and data.",
+      "requiredSkills": [
+        "Focus pulling",
+        "Camera prep",
+        "Data management"
+      ],
+      "portfolioTypes": [
+        "Videos",
+        "Showreels"
+      ],
+      "questionSet": "camera",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 7
+    },
+    {
+      "id": "lighting-technician",
+      "name": "Lighting Technician",
+      "categoryId": "camera-production",
+      "icon": "camera",
+      "description": "Rigs and runs lighting for shoots and studio sets.",
+      "requiredSkills": [
+        "Lighting setup",
+        "Electrical safety",
+        "Gels and diffusion"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 8
+    },
+    {
+      "id": "production-assistant",
+      "name": "Production Assistant",
+      "categoryId": "camera-production",
+      "icon": "camera",
+      "description": "Keeps shoots running: logistics, call sheets and set support.",
+      "requiredSkills": [
+        "Set coordination",
+        "Logistics",
+        "Communication"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 9
+    },
+    {
+      "id": "production-coordinator",
+      "name": "Production Coordinator",
+      "categoryId": "camera-production",
+      "icon": "camera",
+      "description": "Coordinates schedules, crew, locations and paperwork.",
+      "requiredSkills": [
+        "Scheduling",
+        "Vendor coordination",
+        "Budget tracking"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 10
+    },
+    {
+      "id": "production-manager",
+      "name": "Production Manager",
+      "categoryId": "camera-production",
+      "icon": "camera",
+      "description": "Owns production plans, budgets and delivery.",
+      "requiredSkills": [
+        "Budgeting",
+        "Crew management",
+        "Delivery planning"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 11
+    },
+    {
+      "id": "director",
+      "name": "Director",
+      "categoryId": "direction-writing",
+      "icon": "clapperboard",
+      "description": "Leads the creative vision and directs shoots end to end.",
+      "requiredSkills": [
+        "Directing",
+        "Storytelling",
+        "Actor direction"
+      ],
+      "portfolioTypes": [
+        "Showreels",
+        "Videos"
+      ],
+      "questionSet": "direction",
+      "hiringTarget": 1,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 12
+    },
+    {
+      "id": "assistant-director",
+      "name": "Assistant Director",
+      "categoryId": "direction-writing",
+      "icon": "clapperboard",
+      "description": "Runs the set schedule and supports the director.",
+      "requiredSkills": [
+        "Scheduling",
+        "Set management",
+        "Breakdowns"
+      ],
+      "portfolioTypes": [
+        "Showreels",
+        "Videos"
+      ],
+      "questionSet": "direction",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 13
+    },
+    {
+      "id": "creative-director",
+      "name": "Creative Director",
+      "categoryId": "direction-writing",
+      "icon": "clapperboard",
+      "description": "Sets the creative direction across campaigns and content.",
+      "requiredSkills": [
+        "Concept development",
+        "Brand storytelling",
+        "Team leadership"
+      ],
+      "portfolioTypes": [
+        "Showreels",
+        "Videos"
+      ],
+      "questionSet": "direction",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 14
+    },
+    {
+      "id": "scriptwriter",
+      "name": "Scriptwriter",
+      "categoryId": "direction-writing",
+      "icon": "clapperboard",
+      "description": "Writes scripts for shows, ads, reels and digital content.",
+      "requiredSkills": [
+        "Scriptwriting",
+        "Dialogue",
+        "Story structure"
+      ],
+      "portfolioTypes": [
+        "Scripts",
+        "Documents"
+      ],
+      "questionSet": "writing",
+      "hiringTarget": 2,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 15
+    },
+    {
+      "id": "screenwriter",
+      "name": "Screenwriter",
+      "categoryId": "direction-writing",
+      "icon": "clapperboard",
+      "description": "Develops screenplays for short and long-form films.",
+      "requiredSkills": [
+        "Screenplay format",
+        "Character development",
+        "Story structure"
+      ],
+      "portfolioTypes": [
+        "Scripts",
+        "Documents"
+      ],
+      "questionSet": "writing",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 16
+    },
+    {
+      "id": "content-writer",
+      "name": "Content Writer",
+      "categoryId": "direction-writing",
+      "icon": "clapperboard",
+      "description": "Writes captions, articles and long-form content.",
+      "requiredSkills": [
+        "Copy editing",
+        "SEO writing",
+        "Research"
+      ],
+      "portfolioTypes": [
+        "Scripts",
+        "Documents"
+      ],
+      "questionSet": "writing",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 17
+    },
+    {
+      "id": "copywriter",
+      "name": "Copywriter",
+      "categoryId": "direction-writing",
+      "icon": "clapperboard",
+      "description": "Writes ad copy, taglines and campaign lines.",
+      "requiredSkills": [
+        "Ad copy",
+        "Brand voice",
+        "Taglines"
+      ],
+      "portfolioTypes": [
+        "Scripts",
+        "Documents"
+      ],
+      "questionSet": "writing",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 18
+    },
+    {
+      "id": "storyboard-artist",
+      "name": "Storyboard Artist",
+      "categoryId": "direction-writing",
+      "icon": "clapperboard",
+      "description": "Turns scripts into shot-by-shot storyboards.",
+      "requiredSkills": [
+        "Storyboarding",
+        "Sketching",
+        "Shot design"
+      ],
+      "portfolioTypes": [
+        "Graphic designs"
+      ],
+      "questionSet": "design",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 19
+    },
+    {
+      "id": "researcher",
+      "name": "Researcher",
+      "categoryId": "direction-writing",
+      "icon": "clapperboard",
+      "description": "Researches topics, people and facts for content.",
+      "requiredSkills": [
+        "Research",
+        "Fact checking",
+        "Interview prep"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 20
+    },
+    {
+      "id": "video-editor",
+      "name": "Video Editor",
+      "categoryId": "editing-post",
+      "icon": "scissors",
+      "description": "Edits videos for social, YouTube, ads and shows.",
+      "requiredSkills": [
+        "Editing",
+        "Storytelling",
+        "Pacing"
+      ],
+      "portfolioTypes": [
+        "Videos",
+        "Showreels"
+      ],
+      "questionSet": "editing",
+      "hiringTarget": 3,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 21
+    },
+    {
+      "id": "film-editor",
+      "name": "Film Editor",
+      "categoryId": "editing-post",
+      "icon": "scissors",
+      "description": "Edits long-form films and documentaries.",
+      "requiredSkills": [
+        "Long-form editing",
+        "Narrative structure",
+        "Sound sync"
+      ],
+      "portfolioTypes": [
+        "Videos",
+        "Showreels"
+      ],
+      "questionSet": "editing",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 22
+    },
+    {
+      "id": "reel-editor",
+      "name": "Reel Editor",
+      "categoryId": "editing-post",
+      "icon": "scissors",
+      "description": "Cuts fast, engaging reels for Instagram and YouTube Shorts.",
+      "requiredSkills": [
+        "Short-form editing",
+        "Trends",
+        "Captions"
+      ],
+      "portfolioTypes": [
+        "Videos",
+        "Showreels"
+      ],
+      "questionSet": "editing",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 23
+    },
+    {
+      "id": "audio-editor",
+      "name": "Audio Editor",
+      "categoryId": "editing-post",
+      "icon": "scissors",
+      "description": "Cleans, edits and mixes dialogue and sound.",
+      "requiredSkills": [
+        "Dialogue editing",
+        "Noise reduction",
+        "Mixing"
+      ],
+      "portfolioTypes": [
+        "Audio recordings"
+      ],
+      "questionSet": "audio",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 24
+    },
+    {
+      "id": "colourist",
+      "name": "Colourist",
+      "categoryId": "editing-post",
+      "icon": "scissors",
+      "description": "Grades footage for a consistent, cinematic look.",
+      "requiredSkills": [
+        "Colour grading",
+        "DaVinci Resolve",
+        "Look development"
+      ],
+      "portfolioTypes": [
+        "Videos",
+        "Showreels"
+      ],
+      "questionSet": "editing",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 25
+    },
+    {
+      "id": "motion-graphics-designer",
+      "name": "Motion Graphics Designer",
+      "categoryId": "editing-post",
+      "icon": "scissors",
+      "description": "Designs animated titles, graphics and explainers.",
+      "requiredSkills": [
+        "After Effects",
+        "Animation",
+        "Typography"
+      ],
+      "portfolioTypes": [
+        "Graphic designs"
+      ],
+      "questionSet": "design",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 26
+    },
+    {
+      "id": "vfx-artist",
+      "name": "VFX Artist",
+      "categoryId": "editing-post",
+      "icon": "scissors",
+      "description": "Creates visual effects and compositing.",
+      "requiredSkills": [
+        "Compositing",
+        "Rotoscoping",
+        "Tracking"
+      ],
+      "portfolioTypes": [
+        "Graphic designs"
+      ],
+      "questionSet": "design",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 27
+    },
+    {
+      "id": "animator",
+      "name": "Animator",
+      "categoryId": "editing-post",
+      "icon": "scissors",
+      "description": "Animates 2D or 3D characters and graphics.",
+      "requiredSkills": [
+        "2D animation",
+        "Character animation",
+        "Timing"
+      ],
+      "portfolioTypes": [
+        "Graphic designs"
+      ],
+      "questionSet": "design",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 28
+    },
+    {
+      "id": "3d-artist",
+      "name": "3D Artist",
+      "categoryId": "editing-post",
+      "icon": "scissors",
+      "description": "Models, textures and renders 3D assets.",
+      "requiredSkills": [
+        "3D modelling",
+        "Texturing",
+        "Rendering"
+      ],
+      "portfolioTypes": [
+        "Graphic designs"
+      ],
+      "questionSet": "design",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 29
+    },
+    {
+      "id": "post-production-supervisor",
+      "name": "Post-Production Supervisor",
+      "categoryId": "editing-post",
+      "icon": "scissors",
+      "description": "Oversees the post pipeline from edit to delivery.",
+      "requiredSkills": [
+        "Post workflow",
+        "Quality control",
+        "Team coordination"
+      ],
+      "portfolioTypes": [
+        "Videos",
+        "Showreels"
+      ],
+      "questionSet": "editing",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 30
+    },
+    {
+      "id": "anchor",
+      "name": "Anchor",
+      "categoryId": "presenting-performance",
+      "icon": "mic",
+      "description": "Presents news, shows and live programmes on camera.",
+      "requiredSkills": [
+        "On-camera presence",
+        "Teleprompter",
+        "Live presenting"
+      ],
+      "portfolioTypes": [
+        "Videos",
+        "Showreels"
+      ],
+      "questionSet": "presenting",
+      "hiringTarget": 2,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 31
+    },
+    {
+      "id": "presenter",
+      "name": "Presenter",
+      "categoryId": "presenting-performance",
+      "icon": "mic",
+      "description": "Presents branded, food and lifestyle content.",
+      "requiredSkills": [
+        "On-camera presence",
+        "Script reading",
+        "Improvisation"
+      ],
+      "portfolioTypes": [
+        "Videos",
+        "Showreels"
+      ],
+      "questionSet": "presenting",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 32
+    },
+    {
+      "id": "host",
+      "name": "Host",
+      "categoryId": "presenting-performance",
+      "icon": "mic",
+      "description": "Hosts events, interviews and live shows.",
+      "requiredSkills": [
+        "Event hosting",
+        "Interviewing",
+        "Crowd engagement"
+      ],
+      "portfolioTypes": [
+        "Videos",
+        "Showreels"
+      ],
+      "questionSet": "presenting",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 33
+    },
+    {
+      "id": "actor",
+      "name": "Actor",
+      "categoryId": "presenting-performance",
+      "icon": "mic",
+      "description": "Performs in ads, short films and digital series.",
+      "requiredSkills": [
+        "Acting",
+        "Dialogue delivery",
+        "Improvisation"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 34
+    },
+    {
+      "id": "model",
+      "name": "Model",
+      "categoryId": "presenting-performance",
+      "icon": "mic",
+      "description": "Models for shoots, campaigns and fashion content.",
+      "requiredSkills": [
+        "Posing",
+        "Expression",
+        "Runway"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 35
+    },
+    {
+      "id": "voice-over-artist",
+      "name": "Voice-over Artist",
+      "categoryId": "presenting-performance",
+      "icon": "mic",
+      "description": "Records voice-overs for ads, explainers and shows.",
+      "requiredSkills": [
+        "Voice modulation",
+        "Script reading",
+        "Home recording"
+      ],
+      "portfolioTypes": [
+        "Audio recordings"
+      ],
+      "questionSet": "audio",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 36
+    },
+    {
+      "id": "dubbing-artist",
+      "name": "Dubbing Artist",
+      "categoryId": "presenting-performance",
+      "icon": "mic",
+      "description": "Dubs dialogue in regional and other languages.",
+      "requiredSkills": [
+        "Lip sync",
+        "Voice matching",
+        "Language skills"
+      ],
+      "portfolioTypes": [
+        "Audio recordings"
+      ],
+      "questionSet": "audio",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 37
+    },
+    {
+      "id": "influencer",
+      "name": "Influencer",
+      "categoryId": "presenting-performance",
+      "icon": "mic",
+      "description": "Creates and promotes content to an engaged audience.",
+      "requiredSkills": [
+        "Audience engagement",
+        "Brand collaborations",
+        "Content planning"
+      ],
+      "portfolioTypes": [
+        "Social media reels",
+        "External portfolio links"
+      ],
+      "questionSet": "influencer",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 38
+    },
+    {
+      "id": "content-creator",
+      "name": "Content Creator",
+      "categoryId": "presenting-performance",
+      "icon": "mic",
+      "description": "Plans, shoots and edits original social content.",
+      "requiredSkills": [
+        "Content planning",
+        "Shooting",
+        "Editing"
+      ],
+      "portfolioTypes": [
+        "Social media reels",
+        "External portfolio links"
+      ],
+      "questionSet": "influencer",
+      "hiringTarget": 3,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 39
+    },
+    {
+      "id": "youtuber",
+      "name": "YouTuber",
+      "categoryId": "presenting-performance",
+      "icon": "mic",
+      "description": "Creates long-form and Shorts content for YouTube.",
+      "requiredSkills": [
+        "YouTube growth",
+        "Scripting",
+        "Editing"
+      ],
+      "portfolioTypes": [
+        "Social media reels",
+        "External portfolio links"
+      ],
+      "questionSet": "influencer",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 40
+    },
+    {
+      "id": "instagram-creator",
+      "name": "Instagram Creator",
+      "categoryId": "presenting-performance",
+      "icon": "mic",
+      "description": "Creates reels, posts and stories for Instagram.",
+      "requiredSkills": [
+        "Reels",
+        "Storytelling",
+        "Trends"
+      ],
+      "portfolioTypes": [
+        "Social media reels",
+        "External portfolio links"
+      ],
+      "questionSet": "influencer",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 41
+    },
+    {
+      "id": "graphic-designer",
+      "name": "Graphic Designer",
+      "categoryId": "design-creative",
+      "icon": "palette",
+      "description": "Designs posts, thumbnails, posters and brand assets.",
+      "requiredSkills": [
+        "Photoshop",
+        "Illustrator",
+        "Layout design"
+      ],
+      "portfolioTypes": [
+        "Graphic designs"
+      ],
+      "questionSet": "design",
+      "hiringTarget": 2,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 42
+    },
+    {
+      "id": "creative-designer",
+      "name": "Creative Designer",
+      "categoryId": "design-creative",
+      "icon": "palette",
+      "description": "Designs campaign creatives across formats.",
+      "requiredSkills": [
+        "Campaign design",
+        "Brand systems",
+        "Typography"
+      ],
+      "portfolioTypes": [
+        "Graphic designs"
+      ],
+      "questionSet": "design",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 43
+    },
+    {
+      "id": "art-director",
+      "name": "Art Director",
+      "categoryId": "design-creative",
+      "icon": "palette",
+      "description": "Leads visual direction for shoots and campaigns.",
+      "requiredSkills": [
+        "Art direction",
+        "Set styling",
+        "Mood boards"
+      ],
+      "portfolioTypes": [
+        "Graphic designs"
+      ],
+      "questionSet": "design",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 44
+    },
+    {
+      "id": "illustrator",
+      "name": "Illustrator",
+      "categoryId": "design-creative",
+      "icon": "palette",
+      "description": "Creates illustrations for content and campaigns.",
+      "requiredSkills": [
+        "Illustration",
+        "Digital painting",
+        "Style development"
+      ],
+      "portfolioTypes": [
+        "Graphic designs"
+      ],
+      "questionSet": "design",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 45
+    },
+    {
+      "id": "ui-ux-designer",
+      "name": "UI/UX Designer",
+      "categoryId": "design-creative",
+      "icon": "palette",
+      "description": "Designs screens and experiences for digital products.",
+      "requiredSkills": [
+        "Figma",
+        "User research",
+        "Prototyping"
+      ],
+      "portfolioTypes": [
+        "Graphic designs"
+      ],
+      "questionSet": "design",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 46
+    },
+    {
+      "id": "set-designer",
+      "name": "Set Designer",
+      "categoryId": "design-creative",
+      "icon": "palette",
+      "description": "Designs and builds sets for shoots.",
+      "requiredSkills": [
+        "Set design",
+        "Props",
+        "Spatial planning"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 47
+    },
+    {
+      "id": "costume-designer",
+      "name": "Costume Designer",
+      "categoryId": "design-creative",
+      "icon": "palette",
+      "description": "Designs and sources costumes for productions.",
+      "requiredSkills": [
+        "Costume design",
+        "Styling",
+        "Sourcing"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 48
+    },
+    {
+      "id": "makeup-artist",
+      "name": "Makeup Artist",
+      "categoryId": "design-creative",
+      "icon": "palette",
+      "description": "Creates on-camera makeup for talent.",
+      "requiredSkills": [
+        "On-camera makeup",
+        "Continuity",
+        "Skin prep"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 49
+    },
+    {
+      "id": "hairstylist",
+      "name": "Hairstylist",
+      "categoryId": "design-creative",
+      "icon": "palette",
+      "description": "Styles hair for shoots and shows.",
+      "requiredSkills": [
+        "Hairstyling",
+        "Continuity",
+        "Quick changes"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 50
+    },
+    {
+      "id": "sound-engineer",
+      "name": "Sound Engineer",
+      "categoryId": "audio-music",
+      "icon": "headphones",
+      "description": "Records and mixes sound on set and in studio.",
+      "requiredSkills": [
+        "Sound recording",
+        "Mixing",
+        "Mic placement"
+      ],
+      "portfolioTypes": [
+        "Audio recordings"
+      ],
+      "questionSet": "audio",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 51
+    },
+    {
+      "id": "sound-designer",
+      "name": "Sound Designer",
+      "categoryId": "audio-music",
+      "icon": "headphones",
+      "description": "Designs sound effects and soundscapes.",
+      "requiredSkills": [
+        "Sound design",
+        "Foley",
+        "Mixing"
+      ],
+      "portfolioTypes": [
+        "Audio recordings"
+      ],
+      "questionSet": "audio",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 52
+    },
+    {
+      "id": "music-producer",
+      "name": "Music Producer",
+      "categoryId": "audio-music",
+      "icon": "headphones",
+      "description": "Produces tracks and music for content.",
+      "requiredSkills": [
+        "Music production",
+        "DAW",
+        "Arrangement"
+      ],
+      "portfolioTypes": [
+        "Audio recordings"
+      ],
+      "questionSet": "audio",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 53
+    },
+    {
+      "id": "music-composer",
+      "name": "Music Composer",
+      "categoryId": "audio-music",
+      "icon": "headphones",
+      "description": "Composes original music and scores.",
+      "requiredSkills": [
+        "Composition",
+        "Scoring",
+        "Orchestration"
+      ],
+      "portfolioTypes": [
+        "Audio recordings"
+      ],
+      "questionSet": "audio",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 54
+    },
+    {
+      "id": "recording-engineer",
+      "name": "Recording Engineer",
+      "categoryId": "audio-music",
+      "icon": "headphones",
+      "description": "Runs recording sessions in studio.",
+      "requiredSkills": [
+        "Session recording",
+        "Signal flow",
+        "Editing"
+      ],
+      "portfolioTypes": [
+        "Audio recordings"
+      ],
+      "questionSet": "audio",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 55
+    },
+    {
+      "id": "audio-technician",
+      "name": "Audio Technician",
+      "categoryId": "audio-music",
+      "icon": "headphones",
+      "description": "Sets up and maintains audio equipment.",
+      "requiredSkills": [
+        "Audio setup",
+        "Troubleshooting",
+        "Live sound"
+      ],
+      "portfolioTypes": [
+        "Audio recordings"
+      ],
+      "questionSet": "audio",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 56
+    },
+    {
+      "id": "social-media-manager",
+      "name": "Social Media Manager",
+      "categoryId": "digital-management",
+      "icon": "megaphone",
+      "description": "Plans and runs social media channels.",
+      "requiredSkills": [
+        "Content calendars",
+        "Analytics",
+        "Community management"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 57
+    },
+    {
+      "id": "digital-marketing-executive",
+      "name": "Digital Marketing Executive",
+      "categoryId": "digital-management",
+      "icon": "megaphone",
+      "description": "Runs digital campaigns and performance marketing.",
+      "requiredSkills": [
+        "Paid ads",
+        "SEO",
+        "Analytics"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 58
+    },
+    {
+      "id": "media-coordinator",
+      "name": "Media Coordinator",
+      "categoryId": "digital-management",
+      "icon": "megaphone",
+      "description": "Coordinates media schedules, assets and partners.",
+      "requiredSkills": [
+        "Coordination",
+        "Asset management",
+        "Scheduling"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 59
+    },
+    {
+      "id": "talent-manager",
+      "name": "Talent Manager",
+      "categoryId": "digital-management",
+      "icon": "megaphone",
+      "description": "Manages creators and talent relationships.",
+      "requiredSkills": [
+        "Talent relations",
+        "Negotiation",
+        "Scheduling"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 60
+    },
+    {
+      "id": "brand-manager",
+      "name": "Brand Manager",
+      "categoryId": "digital-management",
+      "icon": "megaphone",
+      "description": "Owns brand positioning and partnerships.",
+      "requiredSkills": [
+        "Brand strategy",
+        "Partnerships",
+        "Planning"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 61
+    },
+    {
+      "id": "campaign-manager",
+      "name": "Campaign Manager",
+      "categoryId": "digital-management",
+      "icon": "megaphone",
+      "description": "Plans and delivers brand campaigns.",
+      "requiredSkills": [
+        "Campaign planning",
+        "Client servicing",
+        "Reporting"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 62
+    },
+    {
+      "id": "public-relations-executive",
+      "name": "Public Relations Executive",
+      "categoryId": "digital-management",
+      "icon": "megaphone",
+      "description": "Handles press, media relations and announcements.",
+      "requiredSkills": [
+        "Press relations",
+        "Writing",
+        "Networking"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 63
+    },
+    {
+      "id": "business-development-executive",
+      "name": "Business Development Executive",
+      "categoryId": "digital-management",
+      "icon": "megaphone",
+      "description": "Builds partnerships and new business.",
+      "requiredSkills": [
+        "Sales",
+        "Negotiation",
+        "Client relations"
+      ],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 64
+    },
+    {
+      "id": "other",
+      "name": "Other",
+      "categoryId": "other",
+      "icon": "sparkles",
+      "description": "Your role is not listed. Tell us what you do.",
+      "requiredSkills": [],
+      "portfolioTypes": [],
+      "questionSet": "general",
+      "hiringTarget": 0,
+      "active": true,
+      "applicationsOpen": true,
+      "archived": false,
+      "cvRequired": true,
+      "order": 65
+    }
+  ]
+}

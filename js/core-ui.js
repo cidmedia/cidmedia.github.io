@@ -80,6 +80,7 @@
       return;
     }
     if (!t.closest('.nav-more')) closeAllMore(null);
+    if (t.closest('#mobile-nav a')) { setMobile(false); return; }
     if (t.closest('[data-nav-toggle]')) {
       var toggle = t.closest('[data-nav-toggle]');
       setMobile(toggle.getAttribute('aria-expanded') !== 'true');

@@ -5,7 +5,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const ORDER = ['variables', 'base', 'components', 'landing', 'dashboard', 'animations', 'motion3d', 'responsive'];
+const ORDER = ['variables', 'base', 'components', 'public', 'application-form', 'admin', 'admin-candidate', 'admin-hiring', 'admin-setup', 'animations', 'responsive'];
 
 // Conservative minifier: drops comments and collapses whitespace outside strings.
 function minify(css) {

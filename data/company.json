@@ -1,19 +1,44 @@
 {
   "name": "CID",
   "fullName": "Celebrities Influencers Direct You",
-  "platform": "CID – Media Talent Network",
-  "tagline": "Where Talent Meets Opportunity.",
-  "secondaryTagline": "Discover. Showcase. Connect. Hire.",
-  "headline": "Your Talent. Your Portfolio. Your Next Opportunity.",
-  "description": "A dedicated professional network connecting media professionals, creative talent, influencers, celebrities, production houses, agencies and businesses.",
-  "market": "Kerala and India, with future international expansion.",
-  "contact": {
-    "whatsappNumber": "",
-    "email": "",
-    "enquiryFormUrl": "",
-    "officeAddress": ""
-  },
-  "social": {
-    "instagram": ""
+  "industries": ["Digital Media", "Entertainment", "Content Creation", "Media Production", "Influencer Marketing", "Creative Services", "Talent Management"],
+  "campaignTitle": "Join the Future of Media with CID.",
+  "headline": "Your Talent. Our Vision. Extraordinary Possibilities.",
+  "heroText": "CID is bringing together passionate media professionals, creative minds and digital creators to build something extraordinary. If you have the talent, we would love to see your work.",
+  "supporting": "We are building a passionate team of creative professionals. Showcase your skills, experience and best works to become part of the CID journey.",
+  "about": "CID – Celebrities Influencers Direct You – is a new media company working across digital media, entertainment, content creation, media production, influencer marketing, creative services and talent management. Before its official launch, CID is building its founding team.",
+  "whyJoin": [
+    { "icon": "users", "title": "Work with creative professionals", "text": "Join a team of camera crews, editors, writers, presenters, designers and creators." },
+    { "icon": "sparkles", "title": "Showcase your talent", "text": "Your portfolio and best works are at the centre of how we review applications." },
+    { "icon": "clapperboard", "title": "Participate in media projects", "text": "Be part of the productions and content CID creates." },
+    { "icon": "award", "title": "Build professional experience", "text": "Grow your craft on real projects alongside experienced people." },
+    { "icon": "handshake", "title": "Collaborate with creators and influencers", "text": "Work with the creators and influencers CID partners with." },
+    { "icon": "rocket", "title": "Grow with a new media company", "text": "Join early and help shape CID from the start." }
+  ],
+  "howToApply": [
+    { "title": "Select your preferred role", "text": "Pick one primary role and any additional roles that interest you." },
+    { "title": "Enter your details", "text": "Tell us who you are, where you are based and how to reach you." },
+    { "title": "Showcase your best works", "text": "Add photos, videos, scripts, audio or links to your strongest work." },
+    { "title": "Upload your CV", "text": "PDF is preferred. DOC and DOCX are accepted too." },
+    { "title": "Review and submit", "text": "Check everything on one page, then submit your application." },
+    { "title": "Wait to hear from us", "text": "If you are shortlisted, the CID recruitment team will contact you." }
+  ],
+  "faqs": [
+    { "q": "Who can apply?", "a": "Media professionals, creative talent and digital creators who want to join CID in one of the listed roles. Freshers are welcome to apply for roles that suit them.", "draft": true },
+    { "q": "Can I apply for more than one role?", "a": "Yes. Choose one primary role and add any other roles you are interested in on the same application.", "draft": false },
+    { "q": "What should my CV look like?", "a": "Upload one CV as a PDF (preferred), DOC or DOCX, up to 10 MB. Keep it up to date and include your contact details.", "draft": false },
+    { "q": "What should I include in my portfolio?", "a": "Add up to 10 of your best works: photos, videos, scripts, audio, designs or links. For large videos, share a YouTube, Vimeo or Google Drive link instead of uploading the file.", "draft": false },
+    { "q": "When is the application deadline?", "a": "The closing date and a live countdown are shown at the top of this page. Applications cannot be submitted after the deadline.", "draft": false },
+    { "q": "How does shortlisting work?", "a": "The CID recruitment team reviews every application, including your CV and best works. Shortlisted candidates are contacted for the next steps, which may include an interview.", "draft": false },
+    { "q": "How will CID contact me?", "a": "If you are shortlisted, CID will contact you through the email address, phone number or WhatsApp number you provide.", "draft": false },
+    { "q": "Is there an application fee?", "a": "CID will confirm this before recruitment opens.", "draft": true },
+    { "q": "Who can I contact with questions?", "a": "Official CID contact details will be published here once confirmed.", "draft": true }
+  ],
+  "contact": { "email": "", "whatsappNumber": "", "phone": "", "officeAddress": "" },
+  "social": { "instagram": "" },
+  "launchAnnouncement": {
+    "enabled": false,
+    "title": "CID is launching soon",
+    "text": "Thank you to everyone who applied. Our founding team is taking shape, and CID will share launch news here."
   }
 }

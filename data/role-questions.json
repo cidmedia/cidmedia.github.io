@@ -1,0 +1,108 @@
+{
+  "camera": {
+    "title": "Camera, cinematography and videography",
+    "questions": [
+      { "id": "cameraExpertise", "label": "Camera equipment you are confident with", "type": "textarea", "required": true, "max": 600, "placeholder": "For example: cinema cameras, mirrorless bodies, gimbals, sliders" },
+      { "id": "cameraBrands", "label": "Camera brands and models you have used", "type": "text", "required": true, "max": 240, "placeholder": "For example: Sony FX3, Canon C70, Blackmagic Pocket 6K" },
+      { "id": "lensExperience", "label": "Lens experience", "type": "checkboxes", "options": ["Prime lenses", "Zoom lenses", "Anamorphic", "Macro", "Vintage glass"] },
+      { "id": "lightingExperience", "label": "Lighting experience", "type": "select", "required": true, "options": ["None", "Basic", "Intermediate", "Advanced"] },
+      { "id": "droneExperience", "label": "Drone experience", "type": "select", "options": ["None", "Hobby", "Professional", "Licensed operator"] },
+      { "id": "shootTypes", "label": "Types of shoots", "type": "checkboxes", "required": true, "options": ["Commercials", "Music videos", "Events and weddings", "Documentary", "Food content", "Interviews", "Live and multi-camera", "Short films"] },
+      { "id": "ownEquipment", "label": "Do you have your own equipment?", "type": "select", "options": ["No", "Some equipment", "Full kit"] },
+      { "id": "showreelUrl", "label": "Cinematography showreel link", "type": "url", "required": true, "placeholder": "https://" }
+    ]
+  },
+  "photography": {
+    "title": "Photography",
+    "questions": [
+      { "id": "photoSpecialization", "label": "Photography specialization", "type": "checkboxes", "required": true, "options": ["Portrait", "Food", "Product", "Events", "Fashion", "Wedding", "Architecture", "Street"] },
+      { "id": "photoEquipment", "label": "Camera equipment", "type": "text", "required": true, "max": 240 },
+      { "id": "photoSoftware", "label": "Editing software", "type": "checkboxes", "options": ["Lightroom", "Photoshop", "Capture One", "Snapseed"] },
+      { "id": "photoProjects", "label": "Previous project links", "type": "url", "placeholder": "https://" }
+    ]
+  },
+  "writing": {
+    "title": "Writing and scripts",
+    "questions": [
+      { "id": "writingLanguages", "label": "Writing languages", "type": "checkboxes", "required": true, "options": ["Malayalam", "English", "Hindi", "Tamil", "Kannada", "Arabic"] },
+      { "id": "writingExperience", "label": "Writing experience", "type": "textarea", "required": true, "max": 600 },
+      { "id": "contentCategories", "label": "Content categories", "type": "checkboxes", "options": ["Ads and promos", "Reels and shorts", "YouTube long-form", "Web series", "Short films", "Documentary", "Food and lifestyle"] },
+      { "id": "scriptSpecialization", "label": "Scriptwriting specialization", "type": "select", "options": ["Comedy", "Drama", "Commercial", "Informational", "Mixed"] },
+      { "id": "screenplayExperience", "label": "Screenplay experience", "type": "select", "options": ["None", "Short films", "Feature length", "Series"] },
+      { "id": "publishedLinks", "label": "Published work links", "type": "url", "placeholder": "https://" }
+    ]
+  },
+  "editing": {
+    "title": "Editing and post-production",
+    "questions": [
+      { "id": "editingSoftware", "label": "Editing software", "type": "checkboxes", "required": true, "options": ["Adobe Premiere Pro", "DaVinci Resolve", "Final Cut Pro", "After Effects", "CapCut", "Avid Media Composer"] },
+      { "id": "editingSpecialization", "label": "Editing specialization", "type": "checkboxes", "options": ["Reels and shorts", "YouTube long-form", "Commercials", "Music videos", "Documentary", "Films"] },
+      { "id": "colourGrading", "label": "Colour grading experience", "type": "select", "required": true, "options": ["None", "Basic", "Intermediate", "Advanced"] },
+      { "id": "motionGraphics", "label": "Motion graphics experience", "type": "select", "options": ["None", "Basic", "Intermediate", "Advanced"] },
+      { "id": "editingShowreel", "label": "Editing showreel link", "type": "url", "required": true, "placeholder": "https://" }
+    ]
+  },
+  "presenting": {
+    "title": "Anchoring, presenting and hosting",
+    "questions": [
+      { "id": "presentationLanguages", "label": "Presentation languages", "type": "checkboxes", "required": true, "options": ["Malayalam", "English", "Hindi", "Tamil", "Arabic"] },
+      { "id": "anchoringExperience", "label": "Anchoring experience", "type": "textarea", "required": true, "max": 600 },
+      { "id": "eventHosting", "label": "Event hosting experience", "type": "select", "options": ["None", "A few events", "Regular host"] },
+      { "id": "onCamera", "label": "On-camera experience", "type": "select", "required": true, "options": ["None", "Some", "Extensive"] },
+      { "id": "interviewExperience", "label": "Interview experience", "type": "select", "options": ["None", "Some", "Extensive"] },
+      { "id": "presenterShowreel", "label": "Presentation video or showreel link", "type": "url", "placeholder": "https://" }
+    ]
+  },
+  "direction": {
+    "title": "Direction",
+    "questions": [
+      { "id": "directionExperience", "label": "Direction experience", "type": "textarea", "required": true, "max": 600 },
+      { "id": "projectCategories", "label": "Project categories", "type": "checkboxes", "options": ["Ads", "Music videos", "Short films", "Web series", "Documentary", "Branded content", "Live events"] },
+      { "id": "directedWorks", "label": "Directed works", "type": "textarea", "max": 600 },
+      { "id": "creativeSpecialization", "label": "Creative specialization", "type": "text", "max": 200 },
+      { "id": "productionExperience", "label": "Production experience", "type": "select", "options": ["Small crews", "Mid-size crews", "Large productions"] },
+      { "id": "directorShowreel", "label": "Showreel link", "type": "url", "required": true, "placeholder": "https://" }
+    ]
+  },
+  "influencer": {
+    "title": "Influencers and content creators",
+    "questions": [
+      { "id": "contentCategory", "label": "Primary content category", "type": "select", "required": true, "options": ["Food", "Travel", "Lifestyle", "Comedy", "Tech", "Fashion", "Fitness", "Education", "Other"] },
+      { "id": "instagramProfile", "label": "Instagram profile", "type": "url", "platform": "instagram", "placeholder": "https://www.instagram.com/" },
+      { "id": "youtubeChannel", "label": "YouTube channel", "type": "url", "platform": "youtube", "placeholder": "https://www.youtube.com/" },
+      { "id": "facebookPage", "label": "Facebook page", "type": "url", "platform": "facebook", "placeholder": "https://www.facebook.com/" },
+      { "id": "contentLanguages", "label": "Content languages", "type": "checkboxes", "options": ["Malayalam", "English", "Hindi", "Tamil", "Arabic"] },
+      { "id": "brandCollaborations", "label": "Previous brand collaborations", "type": "textarea", "max": 600 },
+      { "id": "bestContent", "label": "Best-performing content link", "type": "url", "placeholder": "https://" },
+      { "id": "followers", "label": "Follower count (self-reported, optional)", "type": "number", "min": 0 }
+    ]
+  },
+  "design": {
+    "title": "Design, motion and visual arts",
+    "questions": [
+      { "id": "designSoftware", "label": "Design software", "type": "checkboxes", "required": true, "options": ["Photoshop", "Illustrator", "InDesign", "Figma", "After Effects", "Blender", "Cinema 4D", "Procreate"] },
+      { "id": "designSpecialization", "label": "Design specialization", "type": "checkboxes", "options": ["Social media creatives", "Branding", "Thumbnails", "Posters", "Motion graphics", "Illustration", "3D"] },
+      { "id": "brandingExperience", "label": "Branding experience", "type": "select", "options": ["None", "Some", "Extensive"] },
+      { "id": "illustrationExperience", "label": "Illustration experience", "type": "select", "options": ["None", "Some", "Extensive"] },
+      { "id": "designPortfolio", "label": "Design portfolio link", "type": "url", "required": true, "placeholder": "https://" }
+    ]
+  },
+  "audio": {
+    "title": "Sound, voice and music",
+    "questions": [
+      { "id": "audioSoftware", "label": "Audio software", "type": "checkboxes", "required": true, "options": ["Pro Tools", "Logic Pro", "Ableton Live", "FL Studio", "Adobe Audition", "Reaper"] },
+      { "id": "recordingEquipment", "label": "Recording equipment", "type": "text", "max": 240 },
+      { "id": "voiceLanguages", "label": "Voice languages", "type": "checkboxes", "options": ["Malayalam", "English", "Hindi", "Tamil", "Arabic"] },
+      { "id": "audioSpecialization", "label": "Audio specialization", "type": "checkboxes", "options": ["Location sound", "Mixing", "Mastering", "Voice-over", "Dubbing", "Music production", "Sound design"] },
+      { "id": "audioProjects", "label": "Previous projects", "type": "textarea", "max": 600 }
+    ]
+  },
+  "general": {
+    "title": "About your work",
+    "questions": [
+      { "id": "relevantExperience", "label": "Describe your most relevant experience for this role", "type": "textarea", "required": true, "max": 800 },
+      { "id": "keyTools", "label": "Key tools, software or equipment you use", "type": "text", "max": 240 },
+      { "id": "workSample", "label": "Link to a work sample", "type": "url", "placeholder": "https://" }
+    ]
+  }
+}

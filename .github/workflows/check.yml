@@ -1,0 +1,30 @@
+# Check-only workflow: builds the site and syntax-checks every module.
+# It does NOT deploy. GitHub Pages publishes directly from the main branch.
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build
+        run: node tools/build.mjs
+      - name: Syntax-check ES modules
+        run: |
+          for f in js/*.js js/admin/*.js; do
+            node --input-type=module --check < "$f" || { echo "Syntax error in $f"; exit 1; }
+          done
+          node --check service-worker.js
+      - name: Ensure no CNAME file
+        run: test ! -f CNAME
